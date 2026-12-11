@@ -1,0 +1,1152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog version="1.0" shop_slug="bulle-de-peau-et-bulle-de-poils">
+  <product sku="AUPOIL-HUILE-30">
+    <name>L'Huile Nourrissante Barbe et Cheveux AU POIL - 30 ml</name>
+    <category>soins</category>
+    <excerpt>Huile nourrissante pour la barbe et les cheveux. Marque : AU POIL. Fabriqué en France.</excerpt>
+    <description>Huile nourrissante pour la barbe et les cheveux. Marque : AU POIL. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AUPOIL-HUILE-30-U">
+        <label>30 ml</label>
+        <price>10.99</price>
+        <weight_grams>130</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/53/3076/53/l-huile-nourrissante-barbe-et-cheveux-au-poil-30-ml.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/54/1024/54/l-huile-nourrissante-barbe-et-cheveux-au-poil-30-ml-2.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/55/2162/55/l-huile-nourrissante-barbe-et-cheveux-au-poil-30-ml-3.jpeg</image>
+    </images>
+  </product>
+  <product sku="AUPOIL-CIRE-75">
+    <name>La Cire Coiffante Barbe et Cheveux AU POIL - 75 ml</name>
+    <category>soins</category>
+    <excerpt>Cire coiffante pour discipliner barbe et cheveux. Marque : AU POIL. Fabriqué en France.</excerpt>
+    <description>Cire coiffante pour discipliner barbe et cheveux. Marque : AU POIL. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AUPOIL-CIRE-75-U">
+        <label>75 ml</label>
+        <price>7.99</price>
+        <weight_grams>100</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/57/3335/57/la-cire-coiffante-barbe-et-cheveux-au-poil-75-ml.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/58/1642/58/la-cire-coiffante-barbe-et-cheveux-au-poil-75-ml-2.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/59/7/59/la-cire-coiffante-barbe-et-cheveux-au-poil-75-ml-3.jpeg</image>
+    </images>
+  </product>
+  <product sku="AUPOIL-BRUME-70">
+    <name>La Brume Barbe Nettoyante et Rafraîchissante AU POIL - 70 ml</name>
+    <category>soins</category>
+    <excerpt>Brume qui nettoie et rafraîchit la barbe sans rinçage. Marque : AU POIL. Fabriqué en France.</excerpt>
+    <description>Brume qui nettoie et rafraîchit la barbe sans rinçage. Marque : AU POIL. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AUPOIL-BRUME-70-U">
+        <label>70 ml</label>
+        <price>9.99</price>
+        <weight_grams>89</weight_grams>
+        <stock>1</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/61/3496/61/la-brume-barbe-nettoyante-et-rafraichissante-au-poil-70-ml.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/62/1963/62/la-brume-barbe-nettoyante-et-rafraichissante-au-poil-70-ml-2.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/63/1880/63/la-brume-barbe-nettoyante-et-rafraichissante-au-poil-70-ml-3.jpeg</image>
+    </images>
+  </product>
+  <product sku="AUPOIL-GELRASER-150">
+    <name>Le Gel à Raser Anti-Irritations AU POIL - 150 ml</name>
+    <category>soins</category>
+    <excerpt>Gel à raser qui limite les irritations. Marque : AU POIL. Fabriqué en France.</excerpt>
+    <description>Gel à raser qui limite les irritations. Marque : AU POIL. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AUPOIL-GELRASER-150-U">
+        <label>150 ml</label>
+        <price>10.99</price>
+        <weight_grams>167</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/69/45/69/le-gel-a-raser-anti-irritations-au-poil-150-ml.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/70/689/70/le-gel-a-raser-anti-irritations-au-poil-150-ml-2.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/72/1798/72/le-gel-a-raser-anti-irritations-au-poil-150-ml-4.jpeg</image>
+    </images>
+  </product>
+  <product sku="AUPOIL-GELLAVANT-100">
+    <name>Le Gel Lavant 3 en 1 Corps, Cheveux et Barbe AU POIL - 100 ml</name>
+    <category>savons</category>
+    <excerpt>Gel lavant 3 en 1 pour le corps, les cheveux et la barbe. Marque : AU POIL. Fabriqué en France.</excerpt>
+    <description>Gel lavant 3 en 1 pour le corps, les cheveux et la barbe. Marque : AU POIL. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AUPOIL-GELLAVANT-100-U">
+        <label>100 ml</label>
+        <price>6.99</price>
+        <weight_grams>120</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/73/97/73/le-gel-lavant-3-en-1-corps-cheveux-et-barbe-au-poil-100-ml.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/74/1497/74/le-gel-lavant-3-en-1-corps-cheveux-et-barbe-au-poil-100-ml-2.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/75/2346/75/le-gel-lavant-3-en-1-corps-cheveux-et-barbe-au-poil-100-ml-3.jpeg</image>
+    </images>
+  </product>
+  <product sku="AUPOIL-CREME-75">
+    <name>La Crème Hydratante Visage Après-Rasage AU POIL - 75 ml</name>
+    <category>soins</category>
+    <excerpt>Crème hydratante visage, idéale après le rasage. Marque : AU POIL. Fabriqué en France.</excerpt>
+    <description>Crème hydratante visage, idéale après le rasage. Marque : AU POIL. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AUPOIL-CREME-75-U">
+        <label>75 ml</label>
+        <price>12.99</price>
+        <weight_grams>97</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/77/657/77/la-creme-hydratante-visage-apres-rasage-au-poil-75-ml.png</image>
+      <image>https://media.cdnws.com/_i/434387/78/3505/78/la-creme-hydratante-visage-apres-rasage-au-poil-75-ml-2.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/80/3915/80/la-creme-hydratante-visage-apres-rasage-au-poil-75-ml-4.jpeg</image>
+    </images>
+  </product>
+  <product sku="AUPOIL-DEO">
+    <name>Le Déodorant Sans Sels d'Aluminium AU POIL</name>
+    <category>soins</category>
+    <excerpt>Déodorant sans sels d'aluminium. Marque : AU POIL. Fabriqué en France.</excerpt>
+    <description>Déodorant sans sels d'aluminium. Marque : AU POIL. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AUPOIL-DEO-U">
+        <label>Unité</label>
+        <price>12.99</price>
+        <weight_grams>132</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/81/1457/81/le-deodorant-sans-sels-d-aluminium-au-poil.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/82/398/82/le-deodorant-sans-sels-d-aluminium-au-poil-2.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/83/2979/83/le-deodorant-sans-sels-d-aluminium-au-poil-3.jpeg</image>
+    </images>
+  </product>
+  <product sku="AUPOIL-EDP-100">
+    <name>L'Eau de Parfum La Force Tranquille AU POIL - 100 ml</name>
+    <category>parfums</category>
+    <excerpt>Eau de parfum masculine La Force Tranquille. Marque : AU POIL. Fabriqué en France.</excerpt>
+    <description>Eau de parfum masculine La Force Tranquille. Marque : AU POIL. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AUPOIL-EDP-100-U">
+        <label>100 ml</label>
+        <price>16.90</price>
+        <weight_grams>311</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/85/2438/85/l-eau-de-parfum-la-force-tranquille-au-poil-100-ml.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/86/3183/86/l-eau-de-parfum-la-force-tranquille-au-poil-100-ml-2.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/87/1045/87/l-eau-de-parfum-la-force-tranquille-au-poil-100-ml-3.jpeg</image>
+    </images>
+  </product>
+  <product sku="AUPOIL-SHAMPOING">
+    <name>Le Shampoing Anti-Pelliculaire Apaisant AU POIL - 100 ml</name>
+    <category>savons</category>
+    <excerpt>Shampoing antipelliculaire apaisant. Marque : AU POIL. Fabriqué en France.</excerpt>
+    <description>Shampoing antipelliculaire apaisant. Marque : AU POIL. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AUPOIL-SHAMPOING-U">
+        <label>100 ml</label>
+        <price>7.99</price>
+        <weight_grams>120</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/89/677/89/le-shampoing-anti-pelliculaire-apaisant-au-poil.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/90/753/90/le-shampoing-anti-pelliculaire-apaisant-au-poil-2.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/91/2386/91/le-shampoing-anti-pelliculaire-apaisant-au-poil-3.jpeg</image>
+    </images>
+  </product>
+  <product sku="COF-AUPOIL-BARBIER">
+    <name>Coffret Barbier AU POIL : gel à raser, brume barbe et huile nourrissante</name>
+    <category>soins</category>
+    <excerpt>Coffret de 3 soins : gel à raser 150 ml, brume barbe 70 ml et huile nourrissante 30 ml. Marque : AU POIL. Fabriqué en France.</excerpt>
+    <description>Coffret de 3 soins : gel à raser 150 ml, brume barbe 70 ml et huile nourrissante 30 ml. Marque : AU POIL. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="COF-AUPOIL-BARBIER-U">
+        <label>Coffret</label>
+        <price>34.99</price>
+        <weight_grams>386</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/949/74/53/coffret-barbier-au-poil-gel-a-raser-brume-barbe-huile-nourri.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/69/45/69/le-gel-a-raser-anti-irritations-au-poil-150-ml.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/61/3496/61/la-brume-barbe-nettoyante-et-rafraichissante-au-poil-70-ml.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/53/3076/53/l-huile-nourrissante-barbe-et-cheveux-au-poil-30-ml.jpeg</image>
+    </images>
+  </product>
+  <product sku="AIBUL0185">
+    <name>Gel douche abricot Cosmébulle, 700 ml</name>
+    <category>savons</category>
+    <excerpt>Gel douche parfum abricot, grand format 700 ml. Marque : Cosmébulle. Fabriqué en France.</excerpt>
+    <description>Gel douche parfum abricot, grand format 700 ml. Marque : Cosmébulle. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AIBUL0185-U">
+        <label>700 ml</label>
+        <price>6.99</price>
+        <weight_grams>800</weight_grams>
+        <stock>6</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/43/100/43/gel-douche-abricot-cosmebulle-700-ml-fabrique-en-france.png</image>
+    </images>
+  </product>
+  <product sku="AIBUL0130">
+    <name>Gel douche relaxant Cosmébulle, 700 ml</name>
+    <category>savons</category>
+    <excerpt>Gel douche relaxant, grand format 700 ml. Marque : Cosmébulle. Fabriqué en France.</excerpt>
+    <description>Gel douche relaxant, grand format 700 ml. Marque : Cosmébulle. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AIBUL0130-U">
+        <label>700 ml</label>
+        <price>7.99</price>
+        <weight_grams>800</weight_grams>
+        <stock>6</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/45/2911/45/gel-douche-relaxant-cosmobulle-700ml.png</image>
+    </images>
+  </product>
+  <product sku="AIBUL0142">
+    <name>Gel douche et shampooing corps et cheveux verveine exotique Cosmébulle, 700 ml</name>
+    <category>savons</category>
+    <excerpt>Gel douche et shampooing 2 en 1, parfum verveine exotique. Marque : Cosmébulle. Fabriqué en France.</excerpt>
+    <description>Gel douche et shampooing 2 en 1, parfum verveine exotique. Marque : Cosmébulle. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AIBUL0142-U">
+        <label>700 ml</label>
+        <price>7.99</price>
+        <weight_grams>800</weight_grams>
+        <stock>6</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/126/2167/27/gel-douche-et-shampooing-corps-et-cheveux-verveine-exotique-cosmebulle-flacon-a-clapet-de-700-ml.png</image>
+    </images>
+  </product>
+  <product sku="AIBUL0119">
+    <name>Gel douche douceur d'argan Cosmébulle, 700 ml</name>
+    <category>savons</category>
+    <excerpt>Gel douche douceur d'argan, grand format 700 ml. Marque : Cosmébulle. Fabriqué en France.</excerpt>
+    <description>Gel douche douceur d'argan, grand format 700 ml. Marque : Cosmébulle. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="AIBUL0119-U">
+        <label>700 ml</label>
+        <price>7.99</price>
+        <weight_grams>800</weight_grams>
+        <stock>6</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/127/2277/28/gel-douche-douceur-d-argan-cosmebulle-flacon-de-700-ml.jpeg</image>
+    </images>
+  </product>
+  <product sku="AIBUL00168">
+    <name>Flacon pompe 250 ml et 1 sachet de shampooing à diluer trésor du verger Cosmébulle</name>
+    <category>savons</category>
+    <excerpt>Flacon pompe réutilisable 250 ml et un sachet de shampooing à diluer. Marque : Cosmébulle. Fabriqué en France.</excerpt>
+    <description>Flacon pompe réutilisable 250 ml et un sachet de shampooing à diluer. Marque : Cosmébulle. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>zero-plastique</label>
+    </labels>
+    <variants>
+      <variant sku="AIBUL00168-U">
+        <label>Flacon + sachet</label>
+        <price>6.99</price>
+        <weight_grams>150</weight_grams>
+        <stock>6</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/132/5/33/shampoing-a-diluer-flacon-250ml-1.png</image>
+      <image>https://media.cdnws.com/_i/434387/128/2277/29/shampooing-a-diluer-tresor-du-verger-cosmebulle-sachet-de-20-g.png</image>
+      <image>https://media.cdnws.com/_i/434387/129/2226/30/flacon-pompe-vide-de-250-ml-pour-shampooing-a-diluer-cosmebulle.png</image>
+    </images>
+  </product>
+  <product sku="AIBUL0167-SACHET">
+    <name>Shampooing à diluer trésor du verger Cosmébulle, sachet 20 g</name>
+    <category>savons</category>
+    <excerpt>Recharge de shampooing à diluer, à mélanger à l'eau dans votre flacon. Marque : Cosmébulle. Fabriqué en France.</excerpt>
+    <description>Recharge de shampooing à diluer, à mélanger à l'eau dans votre flacon. Marque : Cosmébulle. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>zero-plastique</label>
+    </labels>
+    <variants>
+      <variant sku="AIBUL0167-SACHET-U">
+        <label>Sachet 20 g</label>
+        <price>3.70</price>
+        <weight_grams>20</weight_grams>
+        <stock>12</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/131/3525/32/shampoing-a-diluer-12g.png</image>
+      <image>https://media.cdnws.com/_i/434387/128/2277/29/shampooing-a-diluer-tresor-du-verger-cosmebulle-sachet-de-20-g.png</image>
+    </images>
+  </product>
+  <product sku="COSLYS-SHAMPOING-DOUCHE-ALOE-1L">
+    <name>Shampoing douche à l'aloe vera bio Coslys, 1 L</name>
+    <category>savons</category>
+    <excerpt>Shampoing douche à l'aloe vera bio, format familial 1 litre. Marque : Coslys. Fabriqué en France.</excerpt>
+    <description>Shampoing douche à l'aloe vera bio, format familial 1 litre. Marque : Coslys. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="COSLYS-SHAMPOING-DOUCHE-ALOE-1L-U">
+        <label>1 L</label>
+        <price>16.99</price>
+        <weight_grams>1100</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/135/634/36/shampoing-douche-a-l-aloe-vera-bio-coslys-flacon-de-1-l.png</image>
+    </images>
+  </product>
+  <product sku="COSLYS-GEL-LAVANT-NEUTRE-1L">
+    <name>Gel lavant neutre Coslys, 1 L</name>
+    <category>savons</category>
+    <excerpt>Gel lavant neutre pour toute la famille, format 1 litre. Marque : Coslys. Fabriqué en France.</excerpt>
+    <description>Gel lavant neutre pour toute la famille, format 1 litre. Marque : Coslys. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="COSLYS-GEL-LAVANT-NEUTRE-1L-U">
+        <label>1 L</label>
+        <price>15.99</price>
+        <weight_grams>1100</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/965/3413/69/gel-lavant-neutre-coslys-flacon-de-1-l.png</image>
+    </images>
+  </product>
+  <product sku="LILIUM-MONOI">
+    <name>Bougie Monoï de Tahiti, cire de soja et pétales de fleurs, Lilium Blanc</name>
+    <category>decoration</category>
+    <excerpt>Bougie parfumée Monoï de Tahiti en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
+    <description>Bougie parfumée Monoï de Tahiti en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="LILIUM-MONOI-80">
+        <label>80 g (18 à 23 h)</label>
+        <price>9.90</price>
+        <weight_grams>250</weight_grams>
+        <stock>2</stock>
+      </variant>
+      <variant sku="LILIUM-MONOI-200">
+        <label>200 g (40 à 45 h)</label>
+        <price>17.00</price>
+        <weight_grams>450</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/798/712/1/bougie-monoi-de-tahiti-cire-de-soja-et-petales-de-fleurs.jpeg</image>
+    </images>
+  </product>
+  <product sku="LILIUM-VANILLE">
+    <name>Bougie Vanille, cire de soja et pétales de fleurs, Lilium Blanc</name>
+    <category>decoration</category>
+    <excerpt>Bougie parfumée Vanille en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
+    <description>Bougie parfumée Vanille en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="LILIUM-VANILLE-80">
+        <label>80 g (18 à 23 h)</label>
+        <price>9.90</price>
+        <weight_grams>250</weight_grams>
+        <stock>2</stock>
+      </variant>
+      <variant sku="LILIUM-VANILLE-200">
+        <label>200 g (40 à 45 h)</label>
+        <price>17.00</price>
+        <weight_grams>450</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/799/3314/2/bougie-vanille-cire-de-soja-et-petales-de-fleurs.jpeg</image>
+    </images>
+  </product>
+  <product sku="LILIUM-CERISIER">
+    <name>Bougie Fleur de cerisier, cire de soja et pétales de fleurs, Lilium Blanc</name>
+    <category>decoration</category>
+    <excerpt>Bougie parfumée Fleur de cerisier en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
+    <description>Bougie parfumée Fleur de cerisier en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="LILIUM-CERISIER-80">
+        <label>80 g (18 à 23 h)</label>
+        <price>9.90</price>
+        <weight_grams>250</weight_grams>
+        <stock>2</stock>
+      </variant>
+      <variant sku="LILIUM-CERISIER-200">
+        <label>200 g (40 à 45 h)</label>
+        <price>17.00</price>
+        <weight_grams>450</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/800/2712/3/bougie-fleur-de-cerisier-cire-de-soja-et-petales-de-fleurs.jpeg</image>
+    </images>
+  </product>
+  <product sku="LILIUM-FLEURORANGER">
+    <name>Bougie Fleur d'oranger, cire de soja et pétales de fleurs, Lilium Blanc</name>
+    <category>decoration</category>
+    <excerpt>Bougie parfumée Fleur d'oranger en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
+    <description>Bougie parfumée Fleur d'oranger en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="LILIUM-FLEURORANGER-80">
+        <label>80 g (18 à 23 h)</label>
+        <price>9.90</price>
+        <weight_grams>250</weight_grams>
+        <stock>2</stock>
+      </variant>
+      <variant sku="LILIUM-FLEURORANGER-200">
+        <label>200 g (40 à 45 h)</label>
+        <price>17.00</price>
+        <weight_grams>450</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/802/796/5/bougie-fleur-d-oranger-cire-de-soja-et-petales-de-fleurs.jpeg</image>
+    </images>
+  </product>
+  <product sku="LILIUM-ROSE">
+    <name>Bougie Rose, cire de soja et pétales de fleurs, Lilium Blanc</name>
+    <category>decoration</category>
+    <excerpt>Bougie parfumée Rose en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
+    <description>Bougie parfumée Rose en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="LILIUM-ROSE-80">
+        <label>80 g (18 à 23 h)</label>
+        <price>9.90</price>
+        <weight_grams>250</weight_grams>
+        <stock>2</stock>
+      </variant>
+      <variant sku="LILIUM-ROSE-200">
+        <label>200 g (40 à 45 h)</label>
+        <price>17.00</price>
+        <weight_grams>450</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/805/469/8/bougie-rose-cire-de-soja-et-petales-de-fleurs.jpeg</image>
+    </images>
+  </product>
+  <product sku="LILIUM-FRAMBOISE">
+    <name>Bougie Framboise, cire de soja et pétales de fleurs, Lilium Blanc</name>
+    <category>decoration</category>
+    <excerpt>Bougie parfumée Framboise en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
+    <description>Bougie parfumée Framboise en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="LILIUM-FRAMBOISE-80">
+        <label>80 g (18 à 23 h)</label>
+        <price>9.90</price>
+        <weight_grams>250</weight_grams>
+        <stock>2</stock>
+      </variant>
+      <variant sku="LILIUM-FRAMBOISE-200">
+        <label>200 g (40 à 45 h)</label>
+        <price>17.00</price>
+        <weight_grams>450</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/806/3261/9/bougie-framboise-cire-de-soja-et-petales-de-fleurs.jpeg</image>
+    </images>
+  </product>
+  <product sku="LILIUM-NOIXCOCO">
+    <name>Bougie Noix de coco, cire de soja et pétales de fleurs, Lilium Blanc</name>
+    <category>decoration</category>
+    <excerpt>Bougie parfumée Noix de coco en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
+    <description>Bougie parfumée Noix de coco en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="LILIUM-NOIXCOCO-80">
+        <label>80 g (18 à 23 h)</label>
+        <price>9.90</price>
+        <weight_grams>250</weight_grams>
+        <stock>2</stock>
+      </variant>
+      <variant sku="LILIUM-NOIXCOCO-200">
+        <label>200 g (40 à 45 h)</label>
+        <price>17.00</price>
+        <weight_grams>450</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/808/839/11/bougie-noix-de-coco-cire-de-soja-et-petales-de-fleurs.jpeg</image>
+    </images>
+  </product>
+  <product sku="LILIUM-FRUITSROUGES">
+    <name>Bougie Fruits rouges, cire de soja et pétales de fleurs, Lilium Blanc</name>
+    <category>decoration</category>
+    <excerpt>Bougie parfumée Fruits rouges en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
+    <description>Bougie parfumée Fruits rouges en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="LILIUM-FRUITSROUGES-80">
+        <label>80 g (18 à 23 h)</label>
+        <price>9.90</price>
+        <weight_grams>250</weight_grams>
+        <stock>2</stock>
+      </variant>
+      <variant sku="LILIUM-FRUITSROUGES-200">
+        <label>200 g (40 à 45 h)</label>
+        <price>17.00</price>
+        <weight_grams>450</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/809/2739/12/bougie-fruits-rouges-cire-de-soja-et-petales-de-fleurs.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-SHAMPOING-DOUX">
+    <name>Shampoing doux pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Shampoing doux pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Shampoing doux pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="PHYTO-SHAMPOING-DOUX-U">
+        <label>Unité</label>
+        <price>14.90</price>
+        <weight_grams>270</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/898/1374/2/shampoing-doux-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-SHAMPOING-SEC">
+    <name>Shampoing sec naturel pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Shampoing sec naturel pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Shampoing sec naturel pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="PHYTO-SHAMPOING-SEC-U">
+        <label>Unité</label>
+        <price>12.90</price>
+        <weight_grams>100</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/899/2118/3/shampoing-sec-naturel-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-SHAMPOING-BLANCS">
+    <name>Shampoing poils blancs pour chat et chien, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Shampoing poils blancs pour chat et chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Shampoing poils blancs pour chat et chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="PHYTO-SHAMPOING-BLANCS-U">
+        <label>Unité</label>
+        <price>14.90</price>
+        <weight_grams>270</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/900/2127/4/shampoing-poils-blancs-pour-chat-et-chien-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-DEMELANT">
+    <name>Démêlant naturel pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Démêlant naturel pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Démêlant naturel pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="PHYTO-DEMELANT-U">
+        <label>Unité</label>
+        <price>14.90</price>
+        <weight_grams>270</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/901/2331/5/demelant-naturel-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-BAUME-80">
+    <name>Baume pour chien et chat, 80 g, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Baume pour chien et chat, 80 g, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Baume pour chien et chat, 80 g, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="PHYTO-BAUME-80-U">
+        <label>Unité</label>
+        <price>19.90</price>
+        <weight_grams>100</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/902/2947/6/baume-pour-chien-et-chat-80-g-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPASADC250">
+    <name>Shampoing anti-démangeaisons pour chien, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Shampoing anti-démangeaisons pour chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Shampoing anti-démangeaisons pour chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPASADC250-U">
+        <label>Unité</label>
+        <price>14.90</price>
+        <weight_grams>270</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1000/976/0/shampoing-anti-demangeaisons-pour-chien-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPAHRPCC100">
+    <name>Huile sèche repousse du poil pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Huile sèche repousse du poil pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Huile sèche repousse du poil pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAHRPCC100-U">
+        <label>Unité</label>
+        <price>24.90</price>
+        <weight_grams>110</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1001/55/1/huile-seche-pour-pelage-de-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPASONC50">
+    <name>Soin Oti'Nature pour chiens, soin auriculaire naturel 50 ml, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Soin Oti'Nature pour chiens, soin auriculaire naturel 50 ml, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Soin Oti'Nature pour chiens, soin auriculaire naturel 50 ml, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPASONC50-U">
+        <label>Unité</label>
+        <price>19.90</price>
+        <weight_grams>50</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1002/873/2/soin-oti-nature-pour-chiens-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPAPCTC60">
+    <name>Pommade coussinets et truffe pour chien, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Pommade coussinets et truffe pour chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Pommade coussinets et truffe pour chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAPCTC60-U">
+        <label>Unité</label>
+        <price>14.90</price>
+        <weight_grams>80</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1003/3957/3/pommade-coussinets-et-truffe-pour-chien-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPAHDS200">
+    <name>Huile de saumon pour chat et chien, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Huile de saumon pour chat et chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Huile de saumon pour chat et chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAHDS200-U">
+        <label>Unité</label>
+        <price>11.99</price>
+        <weight_grams>230</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1004/945/4/huile-de-saumon-pour-chat-et-chien-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPAPSCC250">
+    <name>Phyto Senior pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Senior pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Senior pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAPSCC250-U">
+        <label>Unité</label>
+        <price>19.90</price>
+        <weight_grams>260</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1010/775/10/phyto-senior-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPAPVECC250">
+    <name>Phyto Vers pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Vers pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Vers pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAPVECC250-U">
+        <label>Unité</label>
+        <price>24.90</price>
+        <weight_grams>260</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1011/708/11/phyto-vers-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPAPAACC250">
+    <name>Phyto Allergo Apaise pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Allergo Apaise pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Allergo Apaise pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAPAACC250-U">
+        <label>Unité</label>
+        <price>19.90</price>
+        <weight_grams>260</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1012/40/12/phyto-allergo-apaise-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPAPMACC250">
+    <name>Phyto Mobilité Articulaire pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Mobilité Articulaire pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Mobilité Articulaire pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAPMACC250-U">
+        <label>Unité</label>
+        <price>19.90</price>
+        <weight_grams>260</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1013/2184/13/phyto-mobilite-articulaire-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPAPTICC250">
+    <name>Phyto Toux Immunité pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Toux Immunité pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Toux Immunité pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAPTICC250-U">
+        <label>Unité</label>
+        <price>19.90</price>
+        <weight_grams>260</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1014/819/14/phyto-toux-immunite-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPABARF300">
+    <name>Phyto Barf Équilibre, complément minéral naturel pour chien, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Barf Équilibre, complément minéral naturel pour chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Barf Équilibre, complément minéral naturel pour chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPABARF300-U">
+        <label>Unité</label>
+        <price>24.90</price>
+        <weight_grams>320</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1015/2759/15/phyto-barf-equilibre-pour-chien-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPASAAC50">
+    <name>Spray apaisant peau sensible pour chien, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Spray apaisant peau sensible pour chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Spray apaisant peau sensible pour chien, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPASAAC50-U">
+        <label>Unité</label>
+        <price>19.90</price>
+        <weight_grams>70</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1016/1268/16/spray-apaisant-peau-sensible-pour-chien-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPACSCCC50">
+    <name>Crème solaire naturelle pour animaux, chat, chien et cheval, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Crème solaire naturelle pour animaux, chat, chien et cheval, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Crème solaire naturelle pour animaux, chat, chien et cheval, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPACSCCC50-U">
+        <label>Unité</label>
+        <price>19.90</price>
+        <weight_grams>70</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1017/1210/17/creme-solaire-naturelle-pour-animaux-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPAGCACH30">
+    <name>Gel peau sensible pour chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Gel peau sensible pour chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Gel peau sensible pour chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAGCACH30-U">
+        <label>Unité</label>
+        <price>14.90</price>
+        <weight_grams>50</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1018/2385/18/gel-peau-sensible-pour-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPALBCC150">
+    <name>Levure de bière 150 g pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Levure de bière 150 g pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Levure de bière 150 g pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPALBCC150-U">
+        <label>Unité</label>
+        <price>7.90</price>
+        <weight_grams>180</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1019/3027/19/levure-de-biere-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="LPAPAICH80">
+    <name>Baume mobilité articulaire pour chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Baume mobilité articulaire pour chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Baume mobilité articulaire pour chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAPAICH80-U">
+        <label>Unité</label>
+        <price>19.90</price>
+        <weight_grams>80</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1020/259/20/baume-mobilite-articulaire-pour-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-DETOX">
+    <name>Phyto Détox pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Détox pour chien et chat, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Détox pour chien et chat, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAPDXCC100">
+        <label>100 ml</label>
+        <price>14.90</price>
+        <weight_grams>100</weight_grams>
+        <stock>4</stock>
+      </variant>
+      <variant sku="LPAPDXCC250">
+        <label>250 ml</label>
+        <price>19.90</price>
+        <weight_grams>260</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/999/3802/4/phyto-detox-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-BOOST">
+    <name>Phyto Boost pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Boost pour chien et chat, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Boost pour chien et chat, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="PHYTO-BOOST-100">
+        <label>100 ml</label>
+        <price>14.90</price>
+        <weight_grams>100</weight_grams>
+        <stock>4</stock>
+      </variant>
+      <variant sku="PHYTO-BOOST-250">
+        <label>250 ml</label>
+        <price>19.90</price>
+        <weight_grams>260</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1005/2841/5/phyto-boost-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-DIGESTION">
+    <name>Phyto Digestion pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Digestion pour chien et chat, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Digestion pour chien et chat, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="PHYTO-DIGESTION-100">
+        <label>100 ml</label>
+        <price>14.90</price>
+        <weight_grams>100</weight_grams>
+        <stock>4</stock>
+      </variant>
+      <variant sku="PHYTO-DIGESTION-250">
+        <label>250 ml</label>
+        <price>19.90</price>
+        <weight_grams>260</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1006/2214/6/phyto-digestion-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-STRESS-APAISE">
+    <name>Phyto Stress Apaise pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Stress Apaise pour chien et chat, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Stress Apaise pour chien et chat, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="PHYTO-STRESS-APAISE-100">
+        <label>100 ml</label>
+        <price>14.90</price>
+        <weight_grams>100</weight_grams>
+        <stock>4</stock>
+      </variant>
+      <variant sku="PHYTO-STRESS-APAISE-250">
+        <label>250 ml</label>
+        <price>19.90</price>
+        <weight_grams>260</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1007/900/7/phyto-stress-apaise-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-EQUILIBRE-SURRENALIEN">
+    <name>Phyto Équilibre Surrénalien pour chien et chat, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Phyto Équilibre Surrénalien pour chien et chat, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Phyto Équilibre Surrénalien pour chien et chat, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="PHYTO-EQUILIBRE-SURRENALIEN-100">
+        <label>100 ml</label>
+        <price>14.90</price>
+        <weight_grams>100</weight_grams>
+        <stock>4</stock>
+      </variant>
+      <variant sku="PHYTO-EQUILIBRE-SURRENALIEN-250">
+        <label>250 ml</label>
+        <price>19.90</price>
+        <weight_grams>260</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1008/2243/8/phyto-equilibre-surrenalien-pour-chien-et-chat-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+  <product sku="PHYTO-BAUME-MYCO-APAISE">
+    <name>Baume Myco'Apaise pour chien et cheval, La Phyto d'Anaïs</name>
+    <category>animaux</category>
+    <excerpt>Baume Myco'Apaise pour chien et cheval, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
+    <description>Baume Myco'Apaise pour chien et cheval, complément à base de plantes, naturel et végane, de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <labels>
+      <label>vegan</label>
+    </labels>
+    <variants>
+      <variant sku="LPAPAFCC80">
+        <label>80 g</label>
+        <price>22.90</price>
+        <weight_grams>80</weight_grams>
+        <stock>4</stock>
+      </variant>
+      <variant sku="LPAPAFCC200">
+        <label>200 g</label>
+        <price>37.90</price>
+        <weight_grams>240</weight_grams>
+        <stock>4</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1009/915/9/baume-myco-apaise-pour-chien-et-cheval-la-phyto-d-anais.jpeg</image>
+    </images>
+  </product>
+</catalog>
