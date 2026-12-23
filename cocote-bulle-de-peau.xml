@@ -3889,6 +3889,60 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
       <image>https://media.cdnws.com/_i/434387/1359/1178/62/bougie-colle-des-ecoliers-saugette-allumee-avec-crayons-de-couleur-et-petit-pot-de-colle.jpeg</image>
     </images>
   </product>
+  <product sku="SAU-ORAGE">
+    <name>Bougie parfumée L'orage, iris et patchouli, cire de soja, Saugette</name>
+    <category>bougies-parfums-interieur</category>
+    <excerpt>Dehors il tonne, dedans on est bien. Iris, vétiver et patchouli composent une senteur boisée et profonde. Bougie à la cire de soja coulée à la main en France. Marque : Saugette.</excerpt>
+    <description>Si les parfums sucrés ne sont pas votre genre, commencez par celle-ci. L'orage est une bougie parfumée au caractère marqué : l'iris en ouverture, la fraîcheur végétale du vétiver, puis un cœur de patchouli qui reste longtemps dans la pièce.
+Elle est coulée à la main en Île-de-France, dans une cire végétale de soja sans OGM, avec un parfum de Grasse. Elle est livrée dans un pochon en lin.
+
+Formats
+
+• 100 g : hauteur 6 cm, diamètre 6,5 cm, 24 h de combustion
+• 200 g : hauteur 8 cm, diamètre 7,5 cm, 48 h de combustion
+Pot en verre réutilisable et recyclable, couvercle en liège. Livrée dans un pochon en lin.
+
+Composition
+Cire végétale de soja, huile parfumée (5 à 10 %), mèche en coton. La liste des substances allergènes n'est pas précisée par la marque : lisez l'étiquette avant utilisation.
+
+Conseils d'utilisation
+
+• Laissez brûler 2 à 3 heures, jusqu'à ce que toute la surface soit liquide.
+• Recoupez la mèche avant chaque allumage : la flamme ne doit pas dépasser 1 cm et ne doit pas fumer.
+• Éteignez en étouffant la flamme plutôt qu'en soufflant.
+• Conservez la bougie dans un endroit tempéré, à l'abri de la lumière.
+
+Précautions d'emploi
+Tenir hors de portée des enfants. Lire l'étiquette avant utilisation.
+
+Sécurité
+
+• Ne laissez jamais une bougie allumée sans surveillance, éteignez-la avant de quitter la pièce ou d'aller dormir.
+• Gardez-la hors de portée des enfants et des animaux, allumée ou éteinte.
+• Éloignez-la des objets inflammables et des courants d'air, ne la placez pas dans une étagère.
+• Laissez au moins 10 cm entre deux bougies allumées et posez-les sur un support stable qui résiste à la chaleur.
+• Laissez refroidir le verre et figer la cire avant de la déplacer.
+• Évitez de respirer directement la fumée et aérez la pièce après chaque utilisation.
+• Produit non comestible.
+Fabricant : JBM &amp; CO - Saugette, 3 rue des Perdrix, 94520 Mandres-les-Roses, France. Contact : contact@saugette.com, 09 87 76 07 16.
+
+Marque : Saugette. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="SAU-ORAGE-100">
+        <label>100 g</label>
+        <price>19.90</price>
+        <weight_grams>220</weight_grams>
+        <stock>1</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/1337/2404/40/bougie-l-orage-saugette-100-g-allumee.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/1335/3298/38/bougie-l-orage-saugette-allumee-devant-une-fenetre-couverte-de-pluie.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/1340/197/43/pochon-en-lin-saugette.jpeg</image>
+    </images>
+  </product>
   <product sku="SAU-FIGUE-SANTAL">
     <name>Bougie parfumée figue et santal, cire de soja, Saugette</name>
     <category>bougies-parfums-interieur</category>
