@@ -359,19 +359,19 @@
     <category>decoration</category>
     <excerpt>Bougie parfumée Monoï de Tahiti en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
     <description>Bougie parfumée Monoï de Tahiti en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
-    <published>true</published>
+    <published>false</published>
     <variants>
       <variant sku="LILIUM-MONOI-80">
         <label>80 g (18 à 23 h)</label>
         <price>9.90</price>
         <weight_grams>250</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
       <variant sku="LILIUM-MONOI-200">
         <label>200 g (40 à 45 h)</label>
         <price>17.00</price>
         <weight_grams>450</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
     </variants>
     <images>
@@ -383,19 +383,19 @@
     <category>decoration</category>
     <excerpt>Bougie parfumée Vanille en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
     <description>Bougie parfumée Vanille en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
-    <published>true</published>
+    <published>false</published>
     <variants>
       <variant sku="LILIUM-VANILLE-80">
         <label>80 g (18 à 23 h)</label>
         <price>9.90</price>
         <weight_grams>250</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
       <variant sku="LILIUM-VANILLE-200">
         <label>200 g (40 à 45 h)</label>
         <price>17.00</price>
         <weight_grams>450</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
     </variants>
     <images>
@@ -407,19 +407,19 @@
     <category>decoration</category>
     <excerpt>Bougie parfumée Fleur de cerisier en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
     <description>Bougie parfumée Fleur de cerisier en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
-    <published>true</published>
+    <published>false</published>
     <variants>
       <variant sku="LILIUM-CERISIER-80">
         <label>80 g (18 à 23 h)</label>
         <price>9.90</price>
         <weight_grams>250</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
       <variant sku="LILIUM-CERISIER-200">
         <label>200 g (40 à 45 h)</label>
         <price>17.00</price>
         <weight_grams>450</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
     </variants>
     <images>
@@ -431,19 +431,19 @@
     <category>decoration</category>
     <excerpt>Bougie parfumée Fleur d'oranger en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
     <description>Bougie parfumée Fleur d'oranger en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
-    <published>true</published>
+    <published>false</published>
     <variants>
       <variant sku="LILIUM-FLEURORANGER-80">
         <label>80 g (18 à 23 h)</label>
         <price>9.90</price>
         <weight_grams>250</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
       <variant sku="LILIUM-FLEURORANGER-200">
         <label>200 g (40 à 45 h)</label>
         <price>17.00</price>
         <weight_grams>450</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
     </variants>
     <images>
@@ -455,19 +455,19 @@
     <category>decoration</category>
     <excerpt>Bougie parfumée Rose en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
     <description>Bougie parfumée Rose en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
-    <published>true</published>
+    <published>false</published>
     <variants>
       <variant sku="LILIUM-ROSE-80">
         <label>80 g (18 à 23 h)</label>
         <price>9.90</price>
         <weight_grams>250</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
       <variant sku="LILIUM-ROSE-200">
         <label>200 g (40 à 45 h)</label>
         <price>17.00</price>
         <weight_grams>450</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
     </variants>
     <images>
@@ -479,19 +479,19 @@
     <category>decoration</category>
     <excerpt>Bougie parfumée Framboise en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
     <description>Bougie parfumée Framboise en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
-    <published>true</published>
+    <published>false</published>
     <variants>
       <variant sku="LILIUM-FRAMBOISE-80">
         <label>80 g (18 à 23 h)</label>
         <price>9.90</price>
         <weight_grams>250</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
       <variant sku="LILIUM-FRAMBOISE-200">
         <label>200 g (40 à 45 h)</label>
         <price>17.00</price>
         <weight_grams>450</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
     </variants>
     <images>
@@ -503,19 +503,19 @@
     <category>decoration</category>
     <excerpt>Bougie parfumée Noix de coco en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
     <description>Bougie parfumée Noix de coco en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
-    <published>true</published>
+    <published>false</published>
     <variants>
       <variant sku="LILIUM-NOIXCOCO-80">
         <label>80 g (18 à 23 h)</label>
         <price>9.90</price>
         <weight_grams>250</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
       <variant sku="LILIUM-NOIXCOCO-200">
         <label>200 g (40 à 45 h)</label>
         <price>17.00</price>
         <weight_grams>450</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
     </variants>
     <images>
@@ -527,19 +527,19 @@
     <category>decoration</category>
     <excerpt>Bougie parfumée Fruits rouges en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Fabriqué en France.</excerpt>
     <description>Bougie parfumée Fruits rouges en cire de soja, décorée de pétales de fleurs, faite à la main en France. Marque : Lilium Blanc. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
-    <published>true</published>
+    <published>false</published>
     <variants>
       <variant sku="LILIUM-FRUITSROUGES-80">
         <label>80 g (18 à 23 h)</label>
         <price>9.90</price>
         <weight_grams>250</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
       <variant sku="LILIUM-FRUITSROUGES-200">
         <label>200 g (40 à 45 h)</label>
         <price>17.00</price>
         <weight_grams>450</weight_grams>
-        <stock>2</stock>
+        <stock>0</stock>
       </variant>
     </variants>
     <images>
@@ -621,7 +621,7 @@
     <variants>
       <variant sku="PHYTO-DEMELANT-U">
         <label>Unité</label>
-        <price>14.90</price>
+        <price>15.90</price>
         <weight_grams>270</weight_grams>
         <stock>4</stock>
       </variant>
@@ -684,7 +684,7 @@
     <variants>
       <variant sku="LPAHRPCC100-U">
         <label>Unité</label>
-        <price>24.90</price>
+        <price>19.90</price>
         <weight_grams>110</weight_grams>
         <stock>4</stock>
       </variant>
@@ -782,7 +782,7 @@
     <category>animaux</category>
     <excerpt>Phyto Vers pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
     <description>Phyto Vers pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
-    <published>true</published>
+    <published>false</published>
     <labels>
       <label>vegan</label>
     </labels>
@@ -791,7 +791,7 @@
         <label>Unité</label>
         <price>24.90</price>
         <weight_grams>260</weight_grams>
-        <stock>4</stock>
+        <stock>0</stock>
       </variant>
     </variants>
     <images>
@@ -803,7 +803,7 @@
     <category>animaux</category>
     <excerpt>Phyto Allergo Apaise pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Fabriqué en France.</excerpt>
     <description>Phyto Allergo Apaise pour chien et chat, soin naturel et végane de La Phyto d'Anaïs. Marque : La Phyto d'Anaïs. Lieu de fabrication : France. Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
-    <published>true</published>
+    <published>false</published>
     <labels>
       <label>vegan</label>
     </labels>
@@ -812,7 +812,7 @@
         <label>Unité</label>
         <price>19.90</price>
         <weight_grams>260</weight_grams>
-        <stock>4</stock>
+        <stock>0</stock>
       </variant>
     </variants>
     <images>
@@ -873,7 +873,7 @@
     <variants>
       <variant sku="LPABARF300-U">
         <label>Unité</label>
-        <price>24.90</price>
+        <price>19.90</price>
         <weight_grams>320</weight_grams>
         <stock>4</stock>
       </variant>
@@ -936,7 +936,7 @@
     <variants>
       <variant sku="LPAGCACH30-U">
         <label>Unité</label>
-        <price>14.90</price>
+        <price>16.90</price>
         <weight_grams>50</weight_grams>
         <stock>4</stock>
       </variant>
