@@ -1349,6 +1349,37 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
       <image>https://media.cdnws.com/_i/434387/426/973/30/shampooing-solide-anti-chute-50-g-mans-beard.jpeg</image>
     </images>
   </product>
+  <product sku="MB205">
+    <name>Beard Shaper, Man's Beard</name>
+    <category>barbe-rasage</category>
+    <excerpt>Beard Shaper Man's Beard. Un gabarit pour dessiner des contours de barbe nets et symétriques. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Beard Shaper Man's Beard – marque française experte du soin de la barbe.
+
+Description
+Un guide pour coiffer et dessiner les contours de votre barbe, accompagné de Hair Grippers pour maintenir les cheveux pendant la coupe ou le lavage du visage.
+
+Conseils d'utilisation
+Utilisez le Beard Shaper comme guide pour tracer les contours de votre barbe, en suivant les instructions de la notice. Placez les Hair Grippers sur cheveux secs, retirez-les avec précaution après usage et conservez-les pour une prochaine utilisation.
+
+Précautions d'emploi
+Accessoire à usage personnel. Contient de petites pièces : tenir hors de portée des jeunes enfants.
+Informations issues du site officiel de la marque Man's Beard.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="MB205-U">
+        <label>Unité</label>
+        <price>10.99</price>
+        <weight_grams>60</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/444/1583/48/beard-shaper-gabarit-de-barbe-mans-beard.png</image>
+    </images>
+  </product>
   <product sku="BIOCO0014">
     <name>Lait corps riche bio monoï 200 ml, Born to Bio</name>
     <category>soins-corps</category>
@@ -1947,6 +1978,67 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
       <image>https://media.cdnws.com/_i/434387/410/180/14/savon-exfoliant-coconut-100-g-mans-beard.jpeg</image>
       <image>https://media.cdnws.com/_i/434387/409/3490/13/deodorant-alun-60-g-mans-beard.jpeg</image>
       <image>https://media.cdnws.com/_i/434387/423/1174/27/shampooing-solide-fortifiant-50-g-mans-beard.jpeg</image>
+    </images>
+  </product>
+  <product sku="COF-MB-BARBE-NETTE">
+    <name>Coffret Barbe Nette Man's Beard, Beard Shaper, shampooing solide anti-chute et savon exfoliant</name>
+    <category>barbe-rasage</category>
+    <excerpt>Coffret Barbe Nette Man's Beard : tailler, laver et exfolier. Beard Shaper (gabarit de contours de barbe), shampooing solide anti-chute (50 g) et savon exfoliant au lait de chèvre (100 g). Image non contractuelle. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Formule : coffret de soins avec un shampooing solide en barre et un savon exfoliant solide, plus un gabarit Beard Shaper.
+Ingrédients clés : orange verte et vitamine B8 (shampooing solide anti-chute), lait de chèvre (savon exfoliant).
+Le Coffret Barbe Nette Man's Beard réunit trois essentiels de Man's Beard, expert français des soins pour la barbe : un gabarit pour dessiner des contours de barbe nets, un shampooing solide anti-chute et un savon exfoliant au lait de chèvre. Un petit coffret pratique, idée cadeau pour homme toute l'année.
+
+Ce que contient le coffret
+
+• 1 Beard Shaper
+• 1 Shampooing Solide Anti-Chute – 50 g
+• 1 Savon Exfoliant Lait de Chèvre – 100 g
+Image non contractuelle : les produits sont ceux du coffret, la présentation peut varier.
+
+Le détail de chaque produit
+
+Beard Shaper
+Le Beard Shaper Man's Beard est un gabarit qui aide à dessiner des contours de barbe nets et symétriques, pour une ligne de barbe précise sans effort.
+
+• Dessiner la ligne de la barbe
+• Contours nets et symétriques des deux côtés
+• Accessoire de taille de barbe simple d'usage
+Conseils d'utilisation : placer le gabarit sur la joue, puis tailler ou raser le long du contour. Nettoyer après usage.
+
+Shampooing Solide Anti-Chute – 50 g
+Le shampooing solide anti-chute Man's Beard aide à lutter contre la chute des cheveux et se transporte partout. Il se présente en barre solide : écologique, compacte et sans flacon plastique.
+
+• Aide à lutter contre la chute des cheveux
+• Format solide, idéal en voyage
+• Alternative au flacon plastique
+Conseils d'utilisation : mouiller la barre et les cheveux, faire mousser, masser le cuir chevelu puis rincer. Laisser sécher la barre entre deux utilisations.
+Précautions d'emploi : usage externe uniquement. Éviter le contact avec les yeux. Tenir hors de portée des enfants.
+
+Savon Exfoliant Lait de Chèvre – 100 g
+Le savon exfoliant au lait de chèvre Man's Beard nettoie la peau et élimine les cellules mortes grâce à son action exfoliante, avec la douceur du lait de chèvre. Il s'utilise pour le visage et le corps.
+
+• Nettoie et exfolie en douceur
+• Aide à affiner le grain de peau
+• Utilisable sur le visage et le corps
+Conseils d'utilisation : faire mousser sur peau humide, masser en mouvements circulaires, puis rincer abondamment. Utiliser 1 à 2 fois par semaine.
+Précautions d'emploi : usage externe uniquement. Éviter le contact avec les yeux. Tenir hors de portée des enfants.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="COF-MB-BARBE-NETTE-U">
+        <label>Coffret</label>
+        <price>34.99</price>
+        <weight_grams>270</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/950/3569/54/coffret-barbe-nette-mans-beard-beard-shaper-shampooing-solid.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/444/1583/48/beard-shaper-gabarit-de-barbe-mans-beard.png</image>
+      <image>https://media.cdnws.com/_i/434387/426/973/30/shampooing-solide-anti-chute-50-g-mans-beard.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/411/339/15/savon-exfoliant-lait-de-chevre-100-g-mans-beard.jpeg</image>
     </images>
   </product>
   <product sku="ANTHEYA-BAUME-RESPHIVER-75">
