@@ -1111,6 +1111,244 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
       <image>https://media.cdnws.com/_i/434387/409/3490/13/deodorant-alun-60-g-mans-beard.jpeg</image>
     </images>
   </product>
+  <product sku="MB012">
+    <name>Savon Exfoliant Coconut – 100 g, Man's Beard</name>
+    <category>savons-solides</category>
+    <excerpt>Savon exfoliant Coconut Man's Beard, 100 g. Un savon pour nettoyer et exfolier la peau et la barbe, parfumé à la noix de coco. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Savon exfoliant Coconut Man's Beard, 100 g – marque française experte du soin de la barbe.
+
+À quoi sert-il ?
+Ce savon élimine les impuretés et les peaux mortes, favorisant ainsi une pousse homogène des poils, tout en laissant un parfum rafraîchissant de noix de coco.
+
+Conseils d'utilisation
+Utilisez-le quotidiennement sur votre visage avant la routine de soins pour des résultats optimaux.
+
+Composition (INCI)
+Sodium palmate*, sodium palm kernelate*, aqua, glycerin, goat milk (lait de chèvre frais), prunus armeniaca seed powder, butyrospermum parkii, glycerin, parfum. *Ingrédients issus de l'agriculture biologique.
+
+Précautions d'emploi
+Usage externe uniquement. Éviter le contact avec les yeux lors de l'application : en cas de contact, rincer abondamment à l'eau claire. Ne pas utiliser sur une peau lésée. En cas d'irritation, arrêter l'utilisation. Tenir hors de portée des enfants.
+Informations issues du site officiel de la marque Man's Beard.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="MB012-U">
+        <label>100 g</label>
+        <price>8.99</price>
+        <weight_grams>115</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/410/180/14/savon-exfoliant-coconut-100-g-mans-beard.jpeg</image>
+    </images>
+  </product>
+  <product sku="MB011">
+    <name>Savon Exfoliant Lait de Chèvre – 100 g, Man's Beard</name>
+    <category>savons-solides</category>
+    <excerpt>Savon exfoliant au lait de chèvre Man's Beard, 100 g. Un savon pour nettoyer et exfolier en douceur la peau et la barbe. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Savon exfoliant au lait de chèvre Alpine Man's Beard, 100 g – marque française experte du soin de la barbe.
+
+À quoi sert-il ?
+Ce savon élimine les impuretés et les peaux mortes, favorisant ainsi une pousse homogène des poils.
+
+Conseils d'utilisation
+Utilisez-le quotidiennement sur votre visage avant la routine de soins pour des résultats optimaux.
+
+Composition (INCI)
+Sodium palmate*, sodium palm kernelate*, aqua, glycerin, sodium citrate, goat milk* (lait de chèvre frais), cymbopogon martinii (H.E. Palmarosa), prunus armeniaca powder, prunus armeniaca oil*, pink clay (argile rose), présence naturelle de citral, limonene, linalool, geraniol. *Ingrédients issus de l'agriculture biologique.
+
+Précautions d'emploi
+Usage externe uniquement. Contient une huile essentielle. Éviter le contact avec les yeux lors de l'application : en cas de contact, rincer abondamment à l'eau claire. Ne pas utiliser sur une peau lésée. En cas d'irritation, arrêter l'utilisation. Tenir hors de portée des enfants.
+Informations issues du site officiel de la marque Man's Beard.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="MB011-U">
+        <label>100 g</label>
+        <price>8.99</price>
+        <weight_grams>115</weight_grams>
+        <stock>5</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/411/339/15/savon-exfoliant-lait-de-chevre-100-g-mans-beard.jpeg</image>
+    </images>
+  </product>
+  <product sku="MB099">
+    <name>Eau de Parfum Santalum – 50 ml, Man's Beard</name>
+    <category>eaux-de-parfum</category>
+    <excerpt>Eau de parfum Santalum Man's Beard, 50 ml. Une signature boisée et douce, centrée sur le santal. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Eau de parfum Santalum Man's Beard, 50 ml – marque française experte du soin de la barbe.
+
+Description
+L'Eau de Parfum Santalum capture l'essence chaleureuse et boisée du santal. Elle marie des notes riches et douces, avec des accents de vanille en note de fond, pour une expérience olfactive intense et captivante.
+
+Conseils d'utilisation
+Vaporisez 1 à 2 fois sur la peau pour profiter de la fragrance tout au long de la journée.
+
+Composition (INCI)
+Alcohol, parfum, limonene, linalool, coumarin.
+
+Précautions d'emploi
+Usage externe uniquement. Liquide et vapeurs inflammables : tenir à l'écart de la chaleur, des flammes et des étincelles. Ne pas vaporiser vers les yeux ni sur une peau irritée ou lésée. En cas de réaction cutanée, arrêter l'utilisation. Tenir hors de portée des enfants.
+Informations issues du site officiel de la marque Man's Beard.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="MB099-U">
+        <label>50 ml</label>
+        <price>35.99</price>
+        <weight_grams>200</weight_grams>
+        <stock>1</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/417/2849/21/eau-de-parfum-santalum-50-ml-mans-beard.jpeg</image>
+    </images>
+  </product>
+  <product sku="MB124">
+    <name>Masque Hydratant Visage – 30 ml, Man's Beard</name>
+    <category>soins-visage</category>
+    <excerpt>Masque hydratant visage Man's Beard, 30 ml. Une hydratation en profondeur aux actifs d'origine naturelle, pour tous types de peau. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Masque hydratant visage Man's Beard, 30 ml – marque française experte du soin de la barbe.
+
+À quoi sert-il ?
+Un soin conçu pour réhydrater et protéger la peau du visage : il aide à contrer la sécheresse cutanée, apaise les irritations et renforce la barrière naturelle de la peau. Idéal pour les peaux stressées, fatiguées ou exposées (pollution, froid, rasage). 99,9 % d'ingrédients d'origine naturelle et 57 % d'ingrédients biologiques selon la marque.
+
+Conseils d'utilisation
+Routine préventive : appliquez une fine couche sur une peau propre et sèche, 1 à 2 fois par semaine. Soin apaisant : en cas de peau sèche ou irritée, appliquez une couche plus généreuse et laissez poser 10 à 15 minutes avant de rincer à l'eau tiède.
+
+Composition (INCI)
+Aloe barbadensis extract*, glyceryl stearate (and) cetearyl alcohol (and) cetyl palmitate (and) cocoglycerides, prunus armeniaca kernel oil*, titanium dioxide, butyrospermum parkii butter*, arachidyl alcohol (and) behenyl alcohol (and) arachidyl glucoside, myristyl myristate, vitis vinifera seed oil*, helianthus annuus seed oil*, simmondsia chinensis oil*, caprylic/capric triglyceride, hamamelis virginiana extract*, saccharum officinarum extract and vaccinium myrtillus extract and citrus aurantium dulcis fruit extract and acer saccharinum extract and citrus medica limonum fruit extract, glycerin, polyglyceryl-6 distearate, dicaprylyl carbonate, opuntia ficus indica seed oil*, xylitylglucoside and anhydroxylitol and xylitol, cera alba, tocopherol, chondrus crispus extract, ethyl lauroyl arginate HCl, sodium benzoate, parfum, citral, limonene, linalool. *Issu de l'agriculture biologique.
+
+Précautions d'emploi
+Usage externe uniquement. Éviter le contact avec les yeux : en cas de contact, rincer abondamment à l'eau claire. En cas d'irritation, arrêter l'utilisation. Ne pas utiliser en cas d'allergie connue à l'un des ingrédients. Tenir hors de portée des enfants.
+Informations issues du site officiel de la marque Man's Beard.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="MB124-U">
+        <label>30 ml</label>
+        <price>19.99</price>
+        <weight_grams>60</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/420/1660/24/masque-hydratant-visage-30-ml-mans-beard.png</image>
+    </images>
+  </product>
+  <product sku="MB093">
+    <name>Shampooing 3 en 1 Parfum Santal – 250 ml, Man's Beard</name>
+    <category>shampoings</category>
+    <excerpt>Shampooing 3 en 1 Man's Beard parfum santal, 250 ml. Il nettoie cheveux, corps et visage et nourrit grâce aux huiles de jojoba, d'abricot, de ricin et d'amande douce. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Shampooing 3 en 1 parfum Santal Man's Beard, 250 ml – marque française experte du soin de la barbe.
+
+À quoi sert-il ?
+Le Shampooing 3 en 1 sert de shampooing pour les cheveux, de gel douche pour le corps et de nettoyant visage. Il nettoie en profondeur tout en hydratant et en nourrissant la peau et les cheveux.
+
+Conseils d'utilisation
+Prélevez une noisette dans le creux de votre main, appliquez sur les cheveux mouillés, le corps ou le visage, massez délicatement pour faire mousser. Rincez abondamment. Convient à une utilisation quotidienne.
+
+Composition (INCI)
+Aqua, disodium laureth sulfosuccinate, decyl glucoside, cocamidopropyl betaine, sodium chloride, PEG-120 methyl glucose dioleate, aloe barbadensis leaf extract, hydrolyzed wheat protein, simmondsia chinensis oil, ricinus communis oil, sodium benzoate, glycerin, ethyl lauroyl arginate HCl, parfum, coumarin, limonene, linalool.
+
+Précautions d'emploi
+Usage externe uniquement. Éviter le contact avec les yeux : en cas de contact, rincer abondamment à l'eau claire. Contient des protéines de blé. En cas d'irritation, arrêter l'utilisation. Tenir hors de portée des enfants.
+Informations issues du site officiel de la marque Man's Beard.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="MB093-U">
+        <label>250 ml</label>
+        <price>21.99</price>
+        <weight_grams>290</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/422/2432/26/shampooing-3-en-1-parfum-santal-250-ml-mans-beard.jpeg</image>
+    </images>
+  </product>
+  <product sku="MB068">
+    <name>Shampooing Solide Fortifiant – 50 g, Man's Beard</name>
+    <category>shampoings</category>
+    <excerpt>Shampooing solide fortifiant Man's Beard, 50 g. Il revitalise, adoucit et fortifie les cheveux, avec une senteur boisée de tonka. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Shampooing solide fortifiant Man's Beard, 50 g – marque française experte du soin de la barbe.
+
+À quoi sert-il ?
+Ce shampooing solide à la tonka boisée est conçu pour revitaliser et adoucir les cheveux, tout en leur apportant une sensation de force et de vitalité.
+
+Conseils d'utilisation
+Mouillez vos cheveux, frottez le shampooing solide entre vos mains pour le faire mousser, puis appliquez sur le cuir chevelu en massant doucement. Rincez abondamment. Laissez sécher la barre entre deux utilisations.
+
+Composition (INCI)
+Hydrogenated vegetable oil, sodium cocoyl isethionate, aqua, polyglyceryl-4 laurate, glycerin, parfum (fragrance), coco glucoside, tetrasodium glutamate diacetate, acacia concinna fruit powder.
+
+Précautions d'emploi
+Usage externe uniquement. Éviter le contact avec les yeux : en cas de contact, rincer abondamment à l'eau claire. En cas d'irritation, arrêter l'utilisation. Tenir hors de portée des enfants.
+Informations issues du site officiel de la marque Man's Beard.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="MB068-U">
+        <label>50 g</label>
+        <price>11.99</price>
+        <weight_grams>65</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/423/1174/27/shampooing-solide-fortifiant-50-g-mans-beard.jpeg</image>
+    </images>
+  </product>
+  <product sku="MB071">
+    <name>Shampooing Solide Anti-Chute – 50 g, Man's Beard</name>
+    <category>shampoings</category>
+    <excerpt>Shampooing solide anti-chute Man's Beard, 50 g. À l'orange verte et à la vitamine B8, il revitalise les cheveux et aide à limiter la chute. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Shampooing solide anti-chute Man's Beard, 50 g – marque française experte du soin de la barbe.
+
+À quoi sert-il ?
+À l'orange verte, ce shampooing solide offre une solution écologique pour des cheveux forts et éclatants et aide à lutter contre la chute des cheveux, selon la marque.
+
+Conseils d'utilisation
+Mouillez vos cheveux, frottez le shampooing solide entre vos mains pour le faire mousser, puis appliquez sur le cuir chevelu en massant doucement. Rincez abondamment.
+
+Composition (INCI)
+Hydrogenated vegetable oil, sodium cocoyl isethionate, aqua, polyglyceryl-4 laurate, glycerin, parfum (fragrance), coco glucoside, biotin, tetrasodium glutamate diacetate.
+
+Précautions d'emploi
+Usage externe uniquement. Éviter le contact avec les yeux : en cas de contact, rincer abondamment à l'eau claire. En cas d'irritation, arrêter l'utilisation. Tenir hors de portée des enfants.
+Informations issues du site officiel de la marque Man's Beard.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="MB071-U">
+        <label>50 g</label>
+        <price>11.99</price>
+        <weight_grams>65</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/426/973/30/shampooing-solide-anti-chute-50-g-mans-beard.jpeg</image>
+    </images>
+  </product>
   <product sku="BIOCO0014">
     <name>Lait corps riche bio monoï 200 ml, Born to Bio</name>
     <category>soins-corps</category>
@@ -1589,6 +1827,126 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
     <images>
       <image>https://media.cdnws.com/_i/434387/932/279/36/coffret-oriental-dreams-3-eaux-de-parfum-modelite-nature.jpeg</image>
       <image>https://media.cdnws.com/_i/434387/963/2595/67/coffret-oriental-dream-parfum-femme.png</image>
+    </images>
+  </product>
+  <product sku="COF-MB-SANTALUM">
+    <name>Coffret Santalum Man's Beard, shampooing 3 en 1, baume à barbe et savon exfoliant</name>
+    <category>barbe-rasage</category>
+    <excerpt>Coffret Santalum Man's Beard : 3 soins au parfum boisé de santal. Shampooing 3 en 1 (250 ml), baume à barbe Santalum (90 ml) et savon exfoliant au lait de chèvre (100 g). Image non contractuelle. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Le Coffret Santalum Man's Beard réunit trois soins de Man's Beard, expert français des soins pour la barbe et pour homme, autour du parfum boisé de santal : un shampooing 3 en 1 pour les cheveux, la barbe et le corps, un baume pour nourrir la barbe et un savon exfoliant pour la peau. Une idée cadeau pour homme, utile toute l'année.
+
+Ce que contient le coffret
+
+• 1 Shampooing 3 en 1 Parfum Santal – 250 ml
+• 1 Baume à Barbe Santalum – 90 ml
+• 1 Savon Exfoliant Lait de Chèvre – 100 g
+Image non contractuelle : les produits sont ceux du coffret, la présentation peut varier.
+
+Le détail de chaque produit
+
+Shampooing 3 en 1 Parfum Santal – 250 ml
+Le shampooing 3 en 1 parfum santal Man's Beard nettoie les cheveux, la barbe et le corps avec un seul produit, pour une routine simple et pratique. Man's Beard l'a parfumé au santal boisé.
+
+• Nettoie cheveux, barbe et corps
+• Parfum santal boisé, coordonné à la gamme Santalum
+• Format 250 ml pratique au quotidien et en voyage
+Conseils d'utilisation : appliquer sur peau et cheveux mouillés, masser, puis rincer abondamment.
+Précautions d'emploi : usage externe uniquement. Éviter le contact avec les yeux. Tenir hors de portée des enfants.
+
+Baume à Barbe Santalum – 90 ml
+Le baume à barbe Santalum de la Gamme Élégance Man's Beard nourrit et protège les poils avec un parfum boisé de santal.
+
+• Barbe nourrie, souple et douce
+• Poils protégés contre le dessèchement
+• Aide à discipliner et structurer la barbe
+Conseils d'utilisation : réchauffer une noisette de baume entre les mains, puis l'appliquer sur la barbe de la racine à la pointe. Peigner.
+Précautions d'emploi : usage externe uniquement. Éviter le contact avec les yeux : en cas de contact, rincer abondamment à l'eau. En cas d'irritation, arrêter l'utilisation. Tenir hors de portée des enfants.
+
+Savon Exfoliant Lait de Chèvre – 100 g
+Le savon exfoliant au lait de chèvre Man's Beard nettoie la peau et élimine les cellules mortes grâce à son action exfoliante, avec la douceur du lait de chèvre. Il s'utilise pour le visage et le corps.
+
+• Nettoie et exfolie en douceur
+• Aide à affiner le grain de peau
+• Utilisable sur le visage et le corps
+Conseils d'utilisation : faire mousser sur peau humide, masser en mouvements circulaires, puis rincer abondamment. Utiliser 1 à 2 fois par semaine.
+Précautions d'emploi : usage externe uniquement. Éviter le contact avec les yeux. Tenir hors de portée des enfants.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="COF-MB-SANTALUM-U">
+        <label>Coffret</label>
+        <price>59.99</price>
+        <weight_grams>665</weight_grams>
+        <stock>1</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/945/3969/49/image.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/422/2432/26/shampooing-3-en-1-parfum-santal-250-ml-mans-beard.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/403/1917/7/baume-a-barbe-santalum-90-ml-mans-beard.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/411/339/15/savon-exfoliant-lait-de-chevre-100-g-mans-beard.jpeg</image>
+    </images>
+  </product>
+  <product sku="COF-MB-DOUCEUR">
+    <name>Coffret Douceur Man's Beard, savon exfoliant Coconut, déodorant alun et shampooing solide</name>
+    <category>soins-corps</category>
+    <excerpt>Coffret Douceur Man's Beard : 3 soins solides pour le corps et les cheveux. Savon exfoliant Coconut (100 g), déodorant à l'alun (60 g) et shampooing solide fortifiant (50 g). Image non contractuelle. Marque : Man's Beard. Fabriqué en France.</excerpt>
+    <description>Le Coffret Douceur Man's Beard réunit trois soins solides de Man's Beard, expert français des soins pour homme : un savon exfoliant à la noix de coco, un déodorant à l'alun et un shampooing solide fortifiant. Un petit coffret pratique, compact et sans flacon plastique, idée cadeau pour homme toute l'année.
+
+Ce que contient le coffret
+
+• 1 Savon Exfoliant Coconut – 100 g
+• 1 Déodorant Alun – 60 g
+• 1 Shampooing Solide Fortifiant – 50 g
+Image non contractuelle : les produits sont ceux du coffret, la présentation peut varier.
+
+Le détail de chaque produit
+
+Savon Exfoliant Coconut – 100 g
+Le savon exfoliant Coconut Man's Beard nettoie la peau et élimine les cellules mortes grâce à son action exfoliante, avec une note de noix de coco. Il s'utilise pour le visage et le corps.
+
+• Nettoie et exfolie en douceur
+• Aide à affiner le grain de peau
+• Utilisable sur le visage et le corps
+Conseils d'utilisation : faire mousser sur peau humide, masser en mouvements circulaires, puis rincer abondamment. Utiliser 1 à 2 fois par semaine.
+Précautions d'emploi : usage externe uniquement. Éviter le contact avec les yeux. Tenir hors de portée des enfants.
+
+Déodorant Alun – 60 g
+Le déodorant à l'alun Man's Beard est un déodorant minéral pour homme, simple, qui aide à limiter les odeurs. Il se présente en pierre pratique et durable.
+
+• Aide à limiter les odeurs corporelles
+• Application simple, sans flacon plastique
+• Format 60 g qui dure longtemps
+Conseils d'utilisation : humidifier la pierre et l'appliquer sur la peau propre et sèche. Laisser sécher la pierre après chaque usage.
+Précautions d'emploi : usage externe uniquement. Ne pas appliquer sur une peau lésée ou juste après le rasage. Tenir hors de portée des enfants.
+
+Shampooing Solide Fortifiant – 50 g
+Le shampooing solide fortifiant Man's Beard nettoie et aide à renforcer les cheveux. Il se présente en barre solide : écologique, compacte et sans flacon plastique.
+
+• Fortifie les cheveux
+• Format solide, idéal en voyage et en salle de sport
+• Alternative au flacon plastique
+Conseils d'utilisation : mouiller la barre et les cheveux, faire mousser, masser puis rincer. Laisser sécher la barre entre deux utilisations pour la conserver plus longtemps.
+Précautions d'emploi : usage externe uniquement. Éviter le contact avec les yeux. Tenir hors de portée des enfants.
+
+Marque : Man's Beard. Lieu de fabrication : France.
+Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins naturels pour toute la famille.</description>
+    <published>true</published>
+    <variants>
+      <variant sku="COF-MB-DOUCEUR-U">
+        <label>Coffret</label>
+        <price>32.99</price>
+        <weight_grams>360</weight_grams>
+        <stock>2</stock>
+      </variant>
+    </variants>
+    <images>
+      <image>https://media.cdnws.com/_i/434387/947/3485/51/image.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/410/180/14/savon-exfoliant-coconut-100-g-mans-beard.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/409/3490/13/deodorant-alun-60-g-mans-beard.jpeg</image>
+      <image>https://media.cdnws.com/_i/434387/423/1174/27/shampooing-solide-fortifiant-50-g-mans-beard.jpeg</image>
     </images>
   </product>
   <product sku="ANTHEYA-BAUME-RESPHIVER-75">
