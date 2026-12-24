@@ -739,7 +739,7 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
         <label>700 ml</label>
         <price>7.99</price>
         <weight_grams>800</weight_grams>
-        <stock>6</stock>
+        <stock>5</stock>
       </variant>
     </variants>
     <images>
@@ -894,7 +894,7 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
         <label>1 L</label>
         <price>16.99</price>
         <weight_grams>1100</weight_grams>
-        <stock>6</stock>
+        <stock>5</stock>
       </variant>
     </variants>
     <images>
@@ -968,7 +968,7 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
         <label>30 ml</label>
         <price>25.99</price>
         <weight_grams>130</weight_grams>
-        <stock>2</stock>
+        <stock>1</stock>
       </variant>
     </variants>
     <images>
@@ -1172,7 +1172,7 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
         <label>100 g</label>
         <price>8.99</price>
         <weight_grams>115</weight_grams>
-        <stock>5</stock>
+        <stock>4</stock>
       </variant>
     </variants>
     <images>
@@ -1503,7 +1503,7 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
         <label>50 ml</label>
         <price>6.90</price>
         <weight_grams>70</weight_grams>
-        <stock>6</stock>
+        <stock>5</stock>
       </variant>
     </variants>
     <images>
@@ -1791,7 +1791,7 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
         <label>Coffret</label>
         <price>12.90</price>
         <weight_grams>300</weight_grams>
-        <stock>10</stock>
+        <stock>9</stock>
       </variant>
     </variants>
     <images>
@@ -2393,7 +2393,7 @@ Vendu par Bulle de peau &amp; Bulle de poils (Péronne), boutique de soins natur
         <label>Unité</label>
         <price>14.90</price>
         <weight_grams>80</weight_grams>
-        <stock>2</stock>
+        <stock>1</stock>
       </variant>
     </variants>
     <images>
